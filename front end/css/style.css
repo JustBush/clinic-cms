@@ -33,6 +33,382 @@ body {
   color: var(--text-dark);
   background: var(--bg-white);
   line-height: 1.6;
+}/* ══════════════════════════════════════════════
+   RESPONSIVE — TABLET (max 1024px)
+══════════════════════════════════════════════ */
+@media (max-width: 1024px) {
+  .header {
+    padding: 14px 30px;
+  }
+
+  .hero {
+    padding: 60px 30px;
+  }
+
+  .hero-title {
+    font-size: 2.2em;
+  }
+
+  .services {
+    padding: 60px 30px;
+  }
+
+  .about {
+    padding: 60px 30px;
+  }
+
+  .contact {
+    padding: 60px 30px;
+  }
+
+  .footer-top {
+    padding: 30px;
+  }
+
+  .footer-bottom {
+    padding: 18px 30px;
+  }
+
+  /* Dashboard */
+  .sidebar {
+    width: 200px;
+  }
+  .main {
+    margin-left: 200px;
+    padding: 20px;
+  }
+}
+
+/* ══════════════════════════════════════════════
+   RESPONSIVE — MOBILE (max 768px)
+══════════════════════════════════════════════ */
+@media (max-width: 768px) {
+
+  /* ── HEADER ── */
+  .header {
+    padding: 12px 20px;
+    gap: 10px;
+  }
+
+  .clinic-name {
+    font-size: 1em;
+  }
+
+  .clinic-tagline {
+    display: none; /* hide tagline on small screens */
+  }
+
+  .nav {
+    display: none; /* hide nav links on mobile */
+  }
+
+  .header-buttons {
+    gap: 6px;
+  }
+
+  .btn-ghost,
+  .btn-white {
+    padding: 7px 14px;
+    font-size: 0.82em;
+  }
+
+  /* ── HERO ── */
+  .hero {
+    flex-direction: column;
+    padding: 50px 20px;
+    text-align: center;
+    min-height: auto;
+  }
+
+  .hero-content {
+    max-width: 100%;
+  }
+
+  .hero-title {
+    font-size: 1.8em;
+    margin-bottom: 14px;
+  }
+
+  .hero-subtitle {
+    font-size: 0.95em;
+  }
+
+  .hero-buttons {
+    justify-content: center;
+    gap: 10px;
+  }
+
+  .btn-primary-lg,
+  .btn-outline-lg {
+    padding: 12px 24px;
+    font-size: 0.9em;
+  }
+
+  .hero-stats {
+    justify-content: center;
+    gap: 16px;
+    padding: 14px 16px;
+  }
+
+  .stat strong {
+    font-size: 1.2em;
+  }
+
+  .stat-divider {
+    height: 30px;
+  }
+
+  .hero-image {
+    width: 100%;
+  }
+
+  .hero-card {
+    min-width: auto;
+    width: 100%;
+    padding: 24px;
+  }
+
+  /* ── SERVICES ── */
+  .services {
+    padding: 50px 20px;
+  }
+
+  .services-grid {
+    grid-template-columns: 1fr 1fr; /* 2 columns on mobile */
+    gap: 14px;
+  }
+
+  .service-card {
+    padding: 20px 16px;
+  }
+
+  .service-icon {
+    width: 44px;
+    height: 44px;
+    font-size: 1.3em;
+  }
+
+  .service-card h3 {
+    font-size: 0.88em;
+  }
+
+  .service-card p {
+    font-size: 0.8em;
+  }
+
+  /* ── SECTION HEADERS ── */
+  .section-header h2 {
+    font-size: 1.6em;
+  }
+
+  /* ── ABOUT ── */
+  .about {
+    flex-direction: column;
+    padding: 50px 20px;
+    gap: 30px;
+  }
+
+  .about-text h2 {
+    font-size: 1.5em;
+  }
+
+  .about-img-placeholder {
+    padding: 40px 20px;
+  }
+
+  /* ── CONTACT ── */
+  .contact {
+    padding: 50px 20px;
+  }
+
+  .contact-cards {
+    grid-template-columns: 1fr 1fr;
+    gap: 14px;
+  }
+
+  .contact-card {
+    padding: 20px 14px;
+  }
+
+  /* ── FOOTER ── */
+  .footer-top {
+    padding: 28px 20px;
+  }
+
+  .footer-bottom {
+    padding: 16px 20px;
+  }
+
+  /* ── FORMS (register & login) ── */
+  .form-container {
+    margin: 20px 16px;
+    padding: 28px 22px;
+    border-radius: 14px;
+  }
+
+  .form-container h2 {
+    font-size: 1.4em;
+  }
+
+  /* ── DASHBOARD ── */
+  .sidebar {
+    width: 100%;
+    min-height: auto;
+    position: relative;
+    flex-direction: row;
+    align-items: center;
+    padding: 12px 16px;
+    flex-wrap: wrap;
+    gap: 6px;
+  }
+
+  .sidebar-brand {
+    margin-bottom: 0;
+    padding-bottom: 0;
+    border-bottom: none;
+    margin-right: auto;
+  }
+
+  .sidebar-menu {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 4px;
+    flex: none;
+  }
+
+  .sidebar-menu li a {
+    padding: 7px 10px;
+    font-size: 0.75em;
+    margin-bottom: 0;
+  }
+
+  .sidebar-menu li a .icon {
+    width: 22px;
+    height: 22px;
+    font-size: 0.8em;
+  }
+
+  .sidebar-menu li.logout {
+    display: none; /* hide logout in mobile nav bar, put it elsewhere */
+  }
+
+  .main {
+    margin-left: 0;
+    padding: 16px;
+  }
+
+  .topbar {
+    padding: 14px 16px;
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+
+  .topbar h2 {
+    font-size: 1em;
+  }
+
+  .row.g-3 {
+    gap: 12px;
+  }
+
+  .col-md-3 {
+    width: 48%; /* 2 stat cards per row on mobile */
+  }
+
+  .stat-card {
+    padding: 16px;
+    gap: 12px;
+  }
+
+  .stat-icon {
+    width: 40px;
+    height: 40px;
+    font-size: 1.1em;
+  }
+
+  .stat-info h3 {
+    font-size: 1.5em;
+  }
+
+  .table-card-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+    padding: 14px 16px;
+  }
+
+  .search-box {
+    width: 100%;
+  }
+
+  /* Make table scrollable horizontally on small screens */
+  .table-card {
+    overflow-x: auto;
+  }
+
+  table {
+    min-width: 600px;
+  }
+
+  thead th,
+  tbody td {
+    padding: 10px 12px;
+    font-size: 0.8em;
+  }
+}
+
+/* ══════════════════════════════════════════════
+   RESPONSIVE — SMALL PHONES (max 480px)
+══════════════════════════════════════════════ */
+@media (max-width: 480px) {
+
+  .hero-title {
+    font-size: 1.5em;
+  }
+
+  .hero-buttons {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .btn-primary-lg,
+  .btn-outline-lg {
+    width: 100%;
+    text-align: center;
+  }
+
+  .hero-stats {
+    flex-direction: column;
+    gap: 12px;
+    text-align: center;
+  }
+
+  .stat-divider {
+    width: 60px;
+    height: 1px;
+  }
+
+  .services-grid {
+    grid-template-columns: 1fr; /* 1 column on very small phones */
+  }
+
+  .contact-cards {
+    grid-template-columns: 1fr;
+  }
+
+  .col-md-3 {
+    width: 100%; /* 1 stat card per row on tiny screens */
+  }
+
+  .form-container {
+    margin: 14px 12px;
+    padding: 24px 16px;
+  }
+
+  .sidebar-menu li a span:not(.icon) {
+    display: none; /* show only icons on tiny screens */
+  }
 }
 
 /* ══════════════════════════════════════════════
@@ -111,7 +487,383 @@ body {
   display: flex;
   gap: 10px;
 }
+/* ══════════════════════════════════════════════
+   RESPONSIVE — TABLET (max 1024px)
+══════════════════════════════════════════════ */
+@media (max-width: 1024px) {
+  .header {
+    padding: 14px 30px;
+  }
 
+  .hero {
+    padding: 60px 30px;
+  }
+
+  .hero-title {
+    font-size: 2.2em;
+  }
+
+  .services {
+    padding: 60px 30px;
+  }
+
+  .about {
+    padding: 60px 30px;
+  }
+
+  .contact {
+    padding: 60px 30px;
+  }
+
+  .footer-top {
+    padding: 30px;
+  }
+
+  .footer-bottom {
+    padding: 18px 30px;
+  }
+
+  /* Dashboard */
+  .sidebar {
+    width: 200px;
+  }
+  .main {
+    margin-left: 200px;
+    padding: 20px;
+  }
+}
+
+/* ══════════════════════════════════════════════
+   RESPONSIVE — MOBILE (max 768px)
+══════════════════════════════════════════════ */
+@media (max-width: 768px) {
+
+  /* ── HEADER ── */
+  .header {
+    padding: 12px 20px;
+    gap: 10px;
+  }
+
+  .clinic-name {
+    font-size: 1em;
+  }
+
+  .clinic-tagline {
+    display: none; /* hide tagline on small screens */
+  }
+
+  .nav {
+    display: none; /* hide nav links on mobile */
+  }
+
+  .header-buttons {
+    gap: 6px;
+  }
+
+  .btn-ghost,
+  .btn-white {
+    padding: 7px 14px;
+    font-size: 0.82em;
+  }
+
+  /* ── HERO ── */
+  .hero {
+    flex-direction: column;
+    padding: 50px 20px;
+    text-align: center;
+    min-height: auto;
+  }
+
+  .hero-content {
+    max-width: 100%;
+  }
+
+  .hero-title {
+    font-size: 1.8em;
+    margin-bottom: 14px;
+  }
+
+  .hero-subtitle {
+    font-size: 0.95em;
+  }
+
+  .hero-buttons {
+    justify-content: center;
+    gap: 10px;
+  }
+
+  .btn-primary-lg,
+  .btn-outline-lg {
+    padding: 12px 24px;
+    font-size: 0.9em;
+  }
+
+  .hero-stats {
+    justify-content: center;
+    gap: 16px;
+    padding: 14px 16px;
+  }
+
+  .stat strong {
+    font-size: 1.2em;
+  }
+
+  .stat-divider {
+    height: 30px;
+  }
+
+  .hero-image {
+    width: 100%;
+  }
+
+  .hero-card {
+    min-width: auto;
+    width: 100%;
+    padding: 24px;
+  }
+
+  /* ── SERVICES ── */
+  .services {
+    padding: 50px 20px;
+  }
+
+  .services-grid {
+    grid-template-columns: 1fr 1fr; /* 2 columns on mobile */
+    gap: 14px;
+  }
+
+  .service-card {
+    padding: 20px 16px;
+  }
+
+  .service-icon {
+    width: 44px;
+    height: 44px;
+    font-size: 1.3em;
+  }
+
+  .service-card h3 {
+    font-size: 0.88em;
+  }
+
+  .service-card p {
+    font-size: 0.8em;
+  }
+
+  /* ── SECTION HEADERS ── */
+  .section-header h2 {
+    font-size: 1.6em;
+  }
+
+  /* ── ABOUT ── */
+  .about {
+    flex-direction: column;
+    padding: 50px 20px;
+    gap: 30px;
+  }
+
+  .about-text h2 {
+    font-size: 1.5em;
+  }
+
+  .about-img-placeholder {
+    padding: 40px 20px;
+  }
+
+  /* ── CONTACT ── */
+  .contact {
+    padding: 50px 20px;
+  }
+
+  .contact-cards {
+    grid-template-columns: 1fr 1fr;
+    gap: 14px;
+  }
+
+  .contact-card {
+    padding: 20px 14px;
+  }
+
+  /* ── FOOTER ── */
+  .footer-top {
+    padding: 28px 20px;
+  }
+
+  .footer-bottom {
+    padding: 16px 20px;
+  }
+
+  /* ── FORMS (register & login) ── */
+  .form-container {
+    margin: 20px 16px;
+    padding: 28px 22px;
+    border-radius: 14px;
+  }
+
+  .form-container h2 {
+    font-size: 1.4em;
+  }
+
+  /* ── DASHBOARD ── */
+  .sidebar {
+    width: 100%;
+    min-height: auto;
+    position: relative;
+    flex-direction: row;
+    align-items: center;
+    padding: 12px 16px;
+    flex-wrap: wrap;
+    gap: 6px;
+  }
+
+  .sidebar-brand {
+    margin-bottom: 0;
+    padding-bottom: 0;
+    border-bottom: none;
+    margin-right: auto;
+  }
+
+  .sidebar-menu {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 4px;
+    flex: none;
+  }
+
+  .sidebar-menu li a {
+    padding: 7px 10px;
+    font-size: 0.75em;
+    margin-bottom: 0;
+  }
+
+  .sidebar-menu li a .icon {
+    width: 22px;
+    height: 22px;
+    font-size: 0.8em;
+  }
+
+  .sidebar-menu li.logout {
+    display: none; /* hide logout in mobile nav bar, put it elsewhere */
+  }
+
+  .main {
+    margin-left: 0;
+    padding: 16px;
+  }
+
+  .topbar {
+    padding: 14px 16px;
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+
+  .topbar h2 {
+    font-size: 1em;
+  }
+
+  .row.g-3 {
+    gap: 12px;
+  }
+
+  .col-md-3 {
+    width: 48%; /* 2 stat cards per row on mobile */
+  }
+
+  .stat-card {
+    padding: 16px;
+    gap: 12px;
+  }
+
+  .stat-icon {
+    width: 40px;
+    height: 40px;
+    font-size: 1.1em;
+  }
+
+  .stat-info h3 {
+    font-size: 1.5em;
+  }
+
+  .table-card-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+    padding: 14px 16px;
+  }
+
+  .search-box {
+    width: 100%;
+  }
+
+  /* Make table scrollable horizontally on small screens */
+  .table-card {
+    overflow-x: auto;
+  }
+
+  table {
+    min-width: 600px;
+  }
+
+  thead th,
+  tbody td {
+    padding: 10px 12px;
+    font-size: 0.8em;
+  }
+}
+
+/* ══════════════════════════════════════════════
+   RESPONSIVE — SMALL PHONES (max 480px)
+══════════════════════════════════════════════ */
+@media (max-width: 480px) {
+
+  .hero-title {
+    font-size: 1.5em;
+  }
+
+  .hero-buttons {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .btn-primary-lg,
+  .btn-outline-lg {
+    width: 100%;
+    text-align: center;
+  }
+
+  .hero-stats {
+    flex-direction: column;
+    gap: 12px;
+    text-align: center;
+  }
+
+  .stat-divider {
+    width: 60px;
+    height: 1px;
+  }
+
+  .services-grid {
+    grid-template-columns: 1fr; /* 1 column on very small phones */
+  }
+
+  .contact-cards {
+    grid-template-columns: 1fr;
+  }
+
+  .col-md-3 {
+    width: 100%; /* 1 stat card per row on tiny screens */
+  }
+
+  .form-container {
+    margin: 14px 12px;
+    padding: 24px 16px;
+  }
+
+  .sidebar-menu li a span:not(.icon) {
+    display: none; /* show only icons on tiny screens */
+  }
+}
 /* ══════════════════════════════════════════════
    BUTTONS
 ══════════════════════════════════════════════ */
@@ -196,7 +948,383 @@ body {
 .btn-primary-sm:hover {
   background: var(--primary-light);
 }
+/* ══════════════════════════════════════════════
+   RESPONSIVE — TABLET (max 1024px)
+══════════════════════════════════════════════ */
+@media (max-width: 1024px) {
+  .header {
+    padding: 14px 30px;
+  }
 
+  .hero {
+    padding: 60px 30px;
+  }
+
+  .hero-title {
+    font-size: 2.2em;
+  }
+
+  .services {
+    padding: 60px 30px;
+  }
+
+  .about {
+    padding: 60px 30px;
+  }
+
+  .contact {
+    padding: 60px 30px;
+  }
+
+  .footer-top {
+    padding: 30px;
+  }
+
+  .footer-bottom {
+    padding: 18px 30px;
+  }
+
+  /* Dashboard */
+  .sidebar {
+    width: 200px;
+  }
+  .main {
+    margin-left: 200px;
+    padding: 20px;
+  }
+}
+
+/* ══════════════════════════════════════════════
+   RESPONSIVE — MOBILE (max 768px)
+══════════════════════════════════════════════ */
+@media (max-width: 768px) {
+
+  /* ── HEADER ── */
+  .header {
+    padding: 12px 20px;
+    gap: 10px;
+  }
+
+  .clinic-name {
+    font-size: 1em;
+  }
+
+  .clinic-tagline {
+    display: none; /* hide tagline on small screens */
+  }
+
+  .nav {
+    display: none; /* hide nav links on mobile */
+  }
+
+  .header-buttons {
+    gap: 6px;
+  }
+
+  .btn-ghost,
+  .btn-white {
+    padding: 7px 14px;
+    font-size: 0.82em;
+  }
+
+  /* ── HERO ── */
+  .hero {
+    flex-direction: column;
+    padding: 50px 20px;
+    text-align: center;
+    min-height: auto;
+  }
+
+  .hero-content {
+    max-width: 100%;
+  }
+
+  .hero-title {
+    font-size: 1.8em;
+    margin-bottom: 14px;
+  }
+
+  .hero-subtitle {
+    font-size: 0.95em;
+  }
+
+  .hero-buttons {
+    justify-content: center;
+    gap: 10px;
+  }
+
+  .btn-primary-lg,
+  .btn-outline-lg {
+    padding: 12px 24px;
+    font-size: 0.9em;
+  }
+
+  .hero-stats {
+    justify-content: center;
+    gap: 16px;
+    padding: 14px 16px;
+  }
+
+  .stat strong {
+    font-size: 1.2em;
+  }
+
+  .stat-divider {
+    height: 30px;
+  }
+
+  .hero-image {
+    width: 100%;
+  }
+
+  .hero-card {
+    min-width: auto;
+    width: 100%;
+    padding: 24px;
+  }
+
+  /* ── SERVICES ── */
+  .services {
+    padding: 50px 20px;
+  }
+
+  .services-grid {
+    grid-template-columns: 1fr 1fr; /* 2 columns on mobile */
+    gap: 14px;
+  }
+
+  .service-card {
+    padding: 20px 16px;
+  }
+
+  .service-icon {
+    width: 44px;
+    height: 44px;
+    font-size: 1.3em;
+  }
+
+  .service-card h3 {
+    font-size: 0.88em;
+  }
+
+  .service-card p {
+    font-size: 0.8em;
+  }
+
+  /* ── SECTION HEADERS ── */
+  .section-header h2 {
+    font-size: 1.6em;
+  }
+
+  /* ── ABOUT ── */
+  .about {
+    flex-direction: column;
+    padding: 50px 20px;
+    gap: 30px;
+  }
+
+  .about-text h2 {
+    font-size: 1.5em;
+  }
+
+  .about-img-placeholder {
+    padding: 40px 20px;
+  }
+
+  /* ── CONTACT ── */
+  .contact {
+    padding: 50px 20px;
+  }
+
+  .contact-cards {
+    grid-template-columns: 1fr 1fr;
+    gap: 14px;
+  }
+
+  .contact-card {
+    padding: 20px 14px;
+  }
+
+  /* ── FOOTER ── */
+  .footer-top {
+    padding: 28px 20px;
+  }
+
+  .footer-bottom {
+    padding: 16px 20px;
+  }
+
+  /* ── FORMS (register & login) ── */
+  .form-container {
+    margin: 20px 16px;
+    padding: 28px 22px;
+    border-radius: 14px;
+  }
+
+  .form-container h2 {
+    font-size: 1.4em;
+  }
+
+  /* ── DASHBOARD ── */
+  .sidebar {
+    width: 100%;
+    min-height: auto;
+    position: relative;
+    flex-direction: row;
+    align-items: center;
+    padding: 12px 16px;
+    flex-wrap: wrap;
+    gap: 6px;
+  }
+
+  .sidebar-brand {
+    margin-bottom: 0;
+    padding-bottom: 0;
+    border-bottom: none;
+    margin-right: auto;
+  }
+
+  .sidebar-menu {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 4px;
+    flex: none;
+  }
+
+  .sidebar-menu li a {
+    padding: 7px 10px;
+    font-size: 0.75em;
+    margin-bottom: 0;
+  }
+
+  .sidebar-menu li a .icon {
+    width: 22px;
+    height: 22px;
+    font-size: 0.8em;
+  }
+
+  .sidebar-menu li.logout {
+    display: none; /* hide logout in mobile nav bar, put it elsewhere */
+  }
+
+  .main {
+    margin-left: 0;
+    padding: 16px;
+  }
+
+  .topbar {
+    padding: 14px 16px;
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+
+  .topbar h2 {
+    font-size: 1em;
+  }
+
+  .row.g-3 {
+    gap: 12px;
+  }
+
+  .col-md-3 {
+    width: 48%; /* 2 stat cards per row on mobile */
+  }
+
+  .stat-card {
+    padding: 16px;
+    gap: 12px;
+  }
+
+  .stat-icon {
+    width: 40px;
+    height: 40px;
+    font-size: 1.1em;
+  }
+
+  .stat-info h3 {
+    font-size: 1.5em;
+  }
+
+  .table-card-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+    padding: 14px 16px;
+  }
+
+  .search-box {
+    width: 100%;
+  }
+
+  /* Make table scrollable horizontally on small screens */
+  .table-card {
+    overflow-x: auto;
+  }
+
+  table {
+    min-width: 600px;
+  }
+
+  thead th,
+  tbody td {
+    padding: 10px 12px;
+    font-size: 0.8em;
+  }
+}
+
+/* ══════════════════════════════════════════════
+   RESPONSIVE — SMALL PHONES (max 480px)
+══════════════════════════════════════════════ */
+@media (max-width: 480px) {
+
+  .hero-title {
+    font-size: 1.5em;
+  }
+
+  .hero-buttons {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .btn-primary-lg,
+  .btn-outline-lg {
+    width: 100%;
+    text-align: center;
+  }
+
+  .hero-stats {
+    flex-direction: column;
+    gap: 12px;
+    text-align: center;
+  }
+
+  .stat-divider {
+    width: 60px;
+    height: 1px;
+  }
+
+  .services-grid {
+    grid-template-columns: 1fr; /* 1 column on very small phones */
+  }
+
+  .contact-cards {
+    grid-template-columns: 1fr;
+  }
+
+  .col-md-3 {
+    width: 100%; /* 1 stat card per row on tiny screens */
+  }
+
+  .form-container {
+    margin: 14px 12px;
+    padding: 24px 16px;
+  }
+
+  .sidebar-menu li a span:not(.icon) {
+    display: none; /* show only icons on tiny screens */
+  }
+}
 /* ══════════════════════════════════════════════
    HERO SECTION
 ══════════════════════════════════════════════ */
@@ -314,7 +1442,383 @@ body {
   margin-bottom: 20px;
   line-height: 1.5;
 }
+/* ══════════════════════════════════════════════
+   RESPONSIVE — TABLET (max 1024px)
+══════════════════════════════════════════════ */
+@media (max-width: 1024px) {
+  .header {
+    padding: 14px 30px;
+  }
 
+  .hero {
+    padding: 60px 30px;
+  }
+
+  .hero-title {
+    font-size: 2.2em;
+  }
+
+  .services {
+    padding: 60px 30px;
+  }
+
+  .about {
+    padding: 60px 30px;
+  }
+
+  .contact {
+    padding: 60px 30px;
+  }
+
+  .footer-top {
+    padding: 30px;
+  }
+
+  .footer-bottom {
+    padding: 18px 30px;
+  }
+
+  /* Dashboard */
+  .sidebar {
+    width: 200px;
+  }
+  .main {
+    margin-left: 200px;
+    padding: 20px;
+  }
+}
+
+/* ══════════════════════════════════════════════
+   RESPONSIVE — MOBILE (max 768px)
+══════════════════════════════════════════════ */
+@media (max-width: 768px) {
+
+  /* ── HEADER ── */
+  .header {
+    padding: 12px 20px;
+    gap: 10px;
+  }
+
+  .clinic-name {
+    font-size: 1em;
+  }
+
+  .clinic-tagline {
+    display: none; /* hide tagline on small screens */
+  }
+
+  .nav {
+    display: none; /* hide nav links on mobile */
+  }
+
+  .header-buttons {
+    gap: 6px;
+  }
+
+  .btn-ghost,
+  .btn-white {
+    padding: 7px 14px;
+    font-size: 0.82em;
+  }
+
+  /* ── HERO ── */
+  .hero {
+    flex-direction: column;
+    padding: 50px 20px;
+    text-align: center;
+    min-height: auto;
+  }
+
+  .hero-content {
+    max-width: 100%;
+  }
+
+  .hero-title {
+    font-size: 1.8em;
+    margin-bottom: 14px;
+  }
+
+  .hero-subtitle {
+    font-size: 0.95em;
+  }
+
+  .hero-buttons {
+    justify-content: center;
+    gap: 10px;
+  }
+
+  .btn-primary-lg,
+  .btn-outline-lg {
+    padding: 12px 24px;
+    font-size: 0.9em;
+  }
+
+  .hero-stats {
+    justify-content: center;
+    gap: 16px;
+    padding: 14px 16px;
+  }
+
+  .stat strong {
+    font-size: 1.2em;
+  }
+
+  .stat-divider {
+    height: 30px;
+  }
+
+  .hero-image {
+    width: 100%;
+  }
+
+  .hero-card {
+    min-width: auto;
+    width: 100%;
+    padding: 24px;
+  }
+
+  /* ── SERVICES ── */
+  .services {
+    padding: 50px 20px;
+  }
+
+  .services-grid {
+    grid-template-columns: 1fr 1fr; /* 2 columns on mobile */
+    gap: 14px;
+  }
+
+  .service-card {
+    padding: 20px 16px;
+  }
+
+  .service-icon {
+    width: 44px;
+    height: 44px;
+    font-size: 1.3em;
+  }
+
+  .service-card h3 {
+    font-size: 0.88em;
+  }
+
+  .service-card p {
+    font-size: 0.8em;
+  }
+
+  /* ── SECTION HEADERS ── */
+  .section-header h2 {
+    font-size: 1.6em;
+  }
+
+  /* ── ABOUT ── */
+  .about {
+    flex-direction: column;
+    padding: 50px 20px;
+    gap: 30px;
+  }
+
+  .about-text h2 {
+    font-size: 1.5em;
+  }
+
+  .about-img-placeholder {
+    padding: 40px 20px;
+  }
+
+  /* ── CONTACT ── */
+  .contact {
+    padding: 50px 20px;
+  }
+
+  .contact-cards {
+    grid-template-columns: 1fr 1fr;
+    gap: 14px;
+  }
+
+  .contact-card {
+    padding: 20px 14px;
+  }
+
+  /* ── FOOTER ── */
+  .footer-top {
+    padding: 28px 20px;
+  }
+
+  .footer-bottom {
+    padding: 16px 20px;
+  }
+
+  /* ── FORMS (register & login) ── */
+  .form-container {
+    margin: 20px 16px;
+    padding: 28px 22px;
+    border-radius: 14px;
+  }
+
+  .form-container h2 {
+    font-size: 1.4em;
+  }
+
+  /* ── DASHBOARD ── */
+  .sidebar {
+    width: 100%;
+    min-height: auto;
+    position: relative;
+    flex-direction: row;
+    align-items: center;
+    padding: 12px 16px;
+    flex-wrap: wrap;
+    gap: 6px;
+  }
+
+  .sidebar-brand {
+    margin-bottom: 0;
+    padding-bottom: 0;
+    border-bottom: none;
+    margin-right: auto;
+  }
+
+  .sidebar-menu {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 4px;
+    flex: none;
+  }
+
+  .sidebar-menu li a {
+    padding: 7px 10px;
+    font-size: 0.75em;
+    margin-bottom: 0;
+  }
+
+  .sidebar-menu li a .icon {
+    width: 22px;
+    height: 22px;
+    font-size: 0.8em;
+  }
+
+  .sidebar-menu li.logout {
+    display: none; /* hide logout in mobile nav bar, put it elsewhere */
+  }
+
+  .main {
+    margin-left: 0;
+    padding: 16px;
+  }
+
+  .topbar {
+    padding: 14px 16px;
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+
+  .topbar h2 {
+    font-size: 1em;
+  }
+
+  .row.g-3 {
+    gap: 12px;
+  }
+
+  .col-md-3 {
+    width: 48%; /* 2 stat cards per row on mobile */
+  }
+
+  .stat-card {
+    padding: 16px;
+    gap: 12px;
+  }
+
+  .stat-icon {
+    width: 40px;
+    height: 40px;
+    font-size: 1.1em;
+  }
+
+  .stat-info h3 {
+    font-size: 1.5em;
+  }
+
+  .table-card-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+    padding: 14px 16px;
+  }
+
+  .search-box {
+    width: 100%;
+  }
+
+  /* Make table scrollable horizontally on small screens */
+  .table-card {
+    overflow-x: auto;
+  }
+
+  table {
+    min-width: 600px;
+  }
+
+  thead th,
+  tbody td {
+    padding: 10px 12px;
+    font-size: 0.8em;
+  }
+}
+
+/* ══════════════════════════════════════════════
+   RESPONSIVE — SMALL PHONES (max 480px)
+══════════════════════════════════════════════ */
+@media (max-width: 480px) {
+
+  .hero-title {
+    font-size: 1.5em;
+  }
+
+  .hero-buttons {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .btn-primary-lg,
+  .btn-outline-lg {
+    width: 100%;
+    text-align: center;
+  }
+
+  .hero-stats {
+    flex-direction: column;
+    gap: 12px;
+    text-align: center;
+  }
+
+  .stat-divider {
+    width: 60px;
+    height: 1px;
+  }
+
+  .services-grid {
+    grid-template-columns: 1fr; /* 1 column on very small phones */
+  }
+
+  .contact-cards {
+    grid-template-columns: 1fr;
+  }
+
+  .col-md-3 {
+    width: 100%; /* 1 stat card per row on tiny screens */
+  }
+
+  .form-container {
+    margin: 14px 12px;
+    padding: 24px 16px;
+  }
+
+  .sidebar-menu li a span:not(.icon) {
+    display: none; /* show only icons on tiny screens */
+  }
+}
 /* ══════════════════════════════════════════════
    SECTION SHARED STYLES
 ══════════════════════════════════════════════ */
@@ -397,6 +1901,382 @@ body {
   color: var(--text-mid);
   font-size: 0.88em;
   line-height: 1.6;
+}/* ══════════════════════════════════════════════
+   RESPONSIVE — TABLET (max 1024px)
+══════════════════════════════════════════════ */
+@media (max-width: 1024px) {
+  .header {
+    padding: 14px 30px;
+  }
+
+  .hero {
+    padding: 60px 30px;
+  }
+
+  .hero-title {
+    font-size: 2.2em;
+  }
+
+  .services {
+    padding: 60px 30px;
+  }
+
+  .about {
+    padding: 60px 30px;
+  }
+
+  .contact {
+    padding: 60px 30px;
+  }
+
+  .footer-top {
+    padding: 30px;
+  }
+
+  .footer-bottom {
+    padding: 18px 30px;
+  }
+
+  /* Dashboard */
+  .sidebar {
+    width: 200px;
+  }
+  .main {
+    margin-left: 200px;
+    padding: 20px;
+  }
+}
+
+/* ══════════════════════════════════════════════
+   RESPONSIVE — MOBILE (max 768px)
+══════════════════════════════════════════════ */
+@media (max-width: 768px) {
+
+  /* ── HEADER ── */
+  .header {
+    padding: 12px 20px;
+    gap: 10px;
+  }
+
+  .clinic-name {
+    font-size: 1em;
+  }
+
+  .clinic-tagline {
+    display: none; /* hide tagline on small screens */
+  }
+
+  .nav {
+    display: none; /* hide nav links on mobile */
+  }
+
+  .header-buttons {
+    gap: 6px;
+  }
+
+  .btn-ghost,
+  .btn-white {
+    padding: 7px 14px;
+    font-size: 0.82em;
+  }
+
+  /* ── HERO ── */
+  .hero {
+    flex-direction: column;
+    padding: 50px 20px;
+    text-align: center;
+    min-height: auto;
+  }
+
+  .hero-content {
+    max-width: 100%;
+  }
+
+  .hero-title {
+    font-size: 1.8em;
+    margin-bottom: 14px;
+  }
+
+  .hero-subtitle {
+    font-size: 0.95em;
+  }
+
+  .hero-buttons {
+    justify-content: center;
+    gap: 10px;
+  }
+
+  .btn-primary-lg,
+  .btn-outline-lg {
+    padding: 12px 24px;
+    font-size: 0.9em;
+  }
+
+  .hero-stats {
+    justify-content: center;
+    gap: 16px;
+    padding: 14px 16px;
+  }
+
+  .stat strong {
+    font-size: 1.2em;
+  }
+
+  .stat-divider {
+    height: 30px;
+  }
+
+  .hero-image {
+    width: 100%;
+  }
+
+  .hero-card {
+    min-width: auto;
+    width: 100%;
+    padding: 24px;
+  }
+
+  /* ── SERVICES ── */
+  .services {
+    padding: 50px 20px;
+  }
+
+  .services-grid {
+    grid-template-columns: 1fr 1fr; /* 2 columns on mobile */
+    gap: 14px;
+  }
+
+  .service-card {
+    padding: 20px 16px;
+  }
+
+  .service-icon {
+    width: 44px;
+    height: 44px;
+    font-size: 1.3em;
+  }
+
+  .service-card h3 {
+    font-size: 0.88em;
+  }
+
+  .service-card p {
+    font-size: 0.8em;
+  }
+
+  /* ── SECTION HEADERS ── */
+  .section-header h2 {
+    font-size: 1.6em;
+  }
+
+  /* ── ABOUT ── */
+  .about {
+    flex-direction: column;
+    padding: 50px 20px;
+    gap: 30px;
+  }
+
+  .about-text h2 {
+    font-size: 1.5em;
+  }
+
+  .about-img-placeholder {
+    padding: 40px 20px;
+  }
+
+  /* ── CONTACT ── */
+  .contact {
+    padding: 50px 20px;
+  }
+
+  .contact-cards {
+    grid-template-columns: 1fr 1fr;
+    gap: 14px;
+  }
+
+  .contact-card {
+    padding: 20px 14px;
+  }
+
+  /* ── FOOTER ── */
+  .footer-top {
+    padding: 28px 20px;
+  }
+
+  .footer-bottom {
+    padding: 16px 20px;
+  }
+
+  /* ── FORMS (register & login) ── */
+  .form-container {
+    margin: 20px 16px;
+    padding: 28px 22px;
+    border-radius: 14px;
+  }
+
+  .form-container h2 {
+    font-size: 1.4em;
+  }
+
+  /* ── DASHBOARD ── */
+  .sidebar {
+    width: 100%;
+    min-height: auto;
+    position: relative;
+    flex-direction: row;
+    align-items: center;
+    padding: 12px 16px;
+    flex-wrap: wrap;
+    gap: 6px;
+  }
+
+  .sidebar-brand {
+    margin-bottom: 0;
+    padding-bottom: 0;
+    border-bottom: none;
+    margin-right: auto;
+  }
+
+  .sidebar-menu {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 4px;
+    flex: none;
+  }
+
+  .sidebar-menu li a {
+    padding: 7px 10px;
+    font-size: 0.75em;
+    margin-bottom: 0;
+  }
+
+  .sidebar-menu li a .icon {
+    width: 22px;
+    height: 22px;
+    font-size: 0.8em;
+  }
+
+  .sidebar-menu li.logout {
+    display: none; /* hide logout in mobile nav bar, put it elsewhere */
+  }
+
+  .main {
+    margin-left: 0;
+    padding: 16px;
+  }
+
+  .topbar {
+    padding: 14px 16px;
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+
+  .topbar h2 {
+    font-size: 1em;
+  }
+
+  .row.g-3 {
+    gap: 12px;
+  }
+
+  .col-md-3 {
+    width: 48%; /* 2 stat cards per row on mobile */
+  }
+
+  .stat-card {
+    padding: 16px;
+    gap: 12px;
+  }
+
+  .stat-icon {
+    width: 40px;
+    height: 40px;
+    font-size: 1.1em;
+  }
+
+  .stat-info h3 {
+    font-size: 1.5em;
+  }
+
+  .table-card-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+    padding: 14px 16px;
+  }
+
+  .search-box {
+    width: 100%;
+  }
+
+  /* Make table scrollable horizontally on small screens */
+  .table-card {
+    overflow-x: auto;
+  }
+
+  table {
+    min-width: 600px;
+  }
+
+  thead th,
+  tbody td {
+    padding: 10px 12px;
+    font-size: 0.8em;
+  }
+}
+
+/* ══════════════════════════════════════════════
+   RESPONSIVE — SMALL PHONES (max 480px)
+══════════════════════════════════════════════ */
+@media (max-width: 480px) {
+
+  .hero-title {
+    font-size: 1.5em;
+  }
+
+  .hero-buttons {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .btn-primary-lg,
+  .btn-outline-lg {
+    width: 100%;
+    text-align: center;
+  }
+
+  .hero-stats {
+    flex-direction: column;
+    gap: 12px;
+    text-align: center;
+  }
+
+  .stat-divider {
+    width: 60px;
+    height: 1px;
+  }
+
+  .services-grid {
+    grid-template-columns: 1fr; /* 1 column on very small phones */
+  }
+
+  .contact-cards {
+    grid-template-columns: 1fr;
+  }
+
+  .col-md-3 {
+    width: 100%; /* 1 stat card per row on tiny screens */
+  }
+
+  .form-container {
+    margin: 14px 12px;
+    padding: 24px 16px;
+  }
+
+  .sidebar-menu li a span:not(.icon) {
+    display: none; /* show only icons on tiny screens */
+  }
 }
 
 /* ══════════════════════════════════════════════
@@ -458,6 +2338,382 @@ body {
   color: var(--text-dark);
   font-size: 0.95em;
   font-weight: 500;
+}/* ══════════════════════════════════════════════
+   RESPONSIVE — TABLET (max 1024px)
+══════════════════════════════════════════════ */
+@media (max-width: 1024px) {
+  .header {
+    padding: 14px 30px;
+  }
+
+  .hero {
+    padding: 60px 30px;
+  }
+
+  .hero-title {
+    font-size: 2.2em;
+  }
+
+  .services {
+    padding: 60px 30px;
+  }
+
+  .about {
+    padding: 60px 30px;
+  }
+
+  .contact {
+    padding: 60px 30px;
+  }
+
+  .footer-top {
+    padding: 30px;
+  }
+
+  .footer-bottom {
+    padding: 18px 30px;
+  }
+
+  /* Dashboard */
+  .sidebar {
+    width: 200px;
+  }
+  .main {
+    margin-left: 200px;
+    padding: 20px;
+  }
+}
+
+/* ══════════════════════════════════════════════
+   RESPONSIVE — MOBILE (max 768px)
+══════════════════════════════════════════════ */
+@media (max-width: 768px) {
+
+  /* ── HEADER ── */
+  .header {
+    padding: 12px 20px;
+    gap: 10px;
+  }
+
+  .clinic-name {
+    font-size: 1em;
+  }
+
+  .clinic-tagline {
+    display: none; /* hide tagline on small screens */
+  }
+
+  .nav {
+    display: none; /* hide nav links on mobile */
+  }
+
+  .header-buttons {
+    gap: 6px;
+  }
+
+  .btn-ghost,
+  .btn-white {
+    padding: 7px 14px;
+    font-size: 0.82em;
+  }
+
+  /* ── HERO ── */
+  .hero {
+    flex-direction: column;
+    padding: 50px 20px;
+    text-align: center;
+    min-height: auto;
+  }
+
+  .hero-content {
+    max-width: 100%;
+  }
+
+  .hero-title {
+    font-size: 1.8em;
+    margin-bottom: 14px;
+  }
+
+  .hero-subtitle {
+    font-size: 0.95em;
+  }
+
+  .hero-buttons {
+    justify-content: center;
+    gap: 10px;
+  }
+
+  .btn-primary-lg,
+  .btn-outline-lg {
+    padding: 12px 24px;
+    font-size: 0.9em;
+  }
+
+  .hero-stats {
+    justify-content: center;
+    gap: 16px;
+    padding: 14px 16px;
+  }
+
+  .stat strong {
+    font-size: 1.2em;
+  }
+
+  .stat-divider {
+    height: 30px;
+  }
+
+  .hero-image {
+    width: 100%;
+  }
+
+  .hero-card {
+    min-width: auto;
+    width: 100%;
+    padding: 24px;
+  }
+
+  /* ── SERVICES ── */
+  .services {
+    padding: 50px 20px;
+  }
+
+  .services-grid {
+    grid-template-columns: 1fr 1fr; /* 2 columns on mobile */
+    gap: 14px;
+  }
+
+  .service-card {
+    padding: 20px 16px;
+  }
+
+  .service-icon {
+    width: 44px;
+    height: 44px;
+    font-size: 1.3em;
+  }
+
+  .service-card h3 {
+    font-size: 0.88em;
+  }
+
+  .service-card p {
+    font-size: 0.8em;
+  }
+
+  /* ── SECTION HEADERS ── */
+  .section-header h2 {
+    font-size: 1.6em;
+  }
+
+  /* ── ABOUT ── */
+  .about {
+    flex-direction: column;
+    padding: 50px 20px;
+    gap: 30px;
+  }
+
+  .about-text h2 {
+    font-size: 1.5em;
+  }
+
+  .about-img-placeholder {
+    padding: 40px 20px;
+  }
+
+  /* ── CONTACT ── */
+  .contact {
+    padding: 50px 20px;
+  }
+
+  .contact-cards {
+    grid-template-columns: 1fr 1fr;
+    gap: 14px;
+  }
+
+  .contact-card {
+    padding: 20px 14px;
+  }
+
+  /* ── FOOTER ── */
+  .footer-top {
+    padding: 28px 20px;
+  }
+
+  .footer-bottom {
+    padding: 16px 20px;
+  }
+
+  /* ── FORMS (register & login) ── */
+  .form-container {
+    margin: 20px 16px;
+    padding: 28px 22px;
+    border-radius: 14px;
+  }
+
+  .form-container h2 {
+    font-size: 1.4em;
+  }
+
+  /* ── DASHBOARD ── */
+  .sidebar {
+    width: 100%;
+    min-height: auto;
+    position: relative;
+    flex-direction: row;
+    align-items: center;
+    padding: 12px 16px;
+    flex-wrap: wrap;
+    gap: 6px;
+  }
+
+  .sidebar-brand {
+    margin-bottom: 0;
+    padding-bottom: 0;
+    border-bottom: none;
+    margin-right: auto;
+  }
+
+  .sidebar-menu {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 4px;
+    flex: none;
+  }
+
+  .sidebar-menu li a {
+    padding: 7px 10px;
+    font-size: 0.75em;
+    margin-bottom: 0;
+  }
+
+  .sidebar-menu li a .icon {
+    width: 22px;
+    height: 22px;
+    font-size: 0.8em;
+  }
+
+  .sidebar-menu li.logout {
+    display: none; /* hide logout in mobile nav bar, put it elsewhere */
+  }
+
+  .main {
+    margin-left: 0;
+    padding: 16px;
+  }
+
+  .topbar {
+    padding: 14px 16px;
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+
+  .topbar h2 {
+    font-size: 1em;
+  }
+
+  .row.g-3 {
+    gap: 12px;
+  }
+
+  .col-md-3 {
+    width: 48%; /* 2 stat cards per row on mobile */
+  }
+
+  .stat-card {
+    padding: 16px;
+    gap: 12px;
+  }
+
+  .stat-icon {
+    width: 40px;
+    height: 40px;
+    font-size: 1.1em;
+  }
+
+  .stat-info h3 {
+    font-size: 1.5em;
+  }
+
+  .table-card-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+    padding: 14px 16px;
+  }
+
+  .search-box {
+    width: 100%;
+  }
+
+  /* Make table scrollable horizontally on small screens */
+  .table-card {
+    overflow-x: auto;
+  }
+
+  table {
+    min-width: 600px;
+  }
+
+  thead th,
+  tbody td {
+    padding: 10px 12px;
+    font-size: 0.8em;
+  }
+}
+
+/* ══════════════════════════════════════════════
+   RESPONSIVE — SMALL PHONES (max 480px)
+══════════════════════════════════════════════ */
+@media (max-width: 480px) {
+
+  .hero-title {
+    font-size: 1.5em;
+  }
+
+  .hero-buttons {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .btn-primary-lg,
+  .btn-outline-lg {
+    width: 100%;
+    text-align: center;
+  }
+
+  .hero-stats {
+    flex-direction: column;
+    gap: 12px;
+    text-align: center;
+  }
+
+  .stat-divider {
+    width: 60px;
+    height: 1px;
+  }
+
+  .services-grid {
+    grid-template-columns: 1fr; /* 1 column on very small phones */
+  }
+
+  .contact-cards {
+    grid-template-columns: 1fr;
+  }
+
+  .col-md-3 {
+    width: 100%; /* 1 stat card per row on tiny screens */
+  }
+
+  .form-container {
+    margin: 14px 12px;
+    padding: 24px 16px;
+  }
+
+  .sidebar-menu li a span:not(.icon) {
+    display: none; /* show only icons on tiny screens */
+  }
 }
 
 /* ══════════════════════════════════════════════
@@ -505,6 +2761,382 @@ body {
 .contact-card p {
   color: var(--text-mid);
   font-size: 0.9em;
+}/* ══════════════════════════════════════════════
+   RESPONSIVE — TABLET (max 1024px)
+══════════════════════════════════════════════ */
+@media (max-width: 1024px) {
+  .header {
+    padding: 14px 30px;
+  }
+
+  .hero {
+    padding: 60px 30px;
+  }
+
+  .hero-title {
+    font-size: 2.2em;
+  }
+
+  .services {
+    padding: 60px 30px;
+  }
+
+  .about {
+    padding: 60px 30px;
+  }
+
+  .contact {
+    padding: 60px 30px;
+  }
+
+  .footer-top {
+    padding: 30px;
+  }
+
+  .footer-bottom {
+    padding: 18px 30px;
+  }
+
+  /* Dashboard */
+  .sidebar {
+    width: 200px;
+  }
+  .main {
+    margin-left: 200px;
+    padding: 20px;
+  }
+}
+
+/* ══════════════════════════════════════════════
+   RESPONSIVE — MOBILE (max 768px)
+══════════════════════════════════════════════ */
+@media (max-width: 768px) {
+
+  /* ── HEADER ── */
+  .header {
+    padding: 12px 20px;
+    gap: 10px;
+  }
+
+  .clinic-name {
+    font-size: 1em;
+  }
+
+  .clinic-tagline {
+    display: none; /* hide tagline on small screens */
+  }
+
+  .nav {
+    display: none; /* hide nav links on mobile */
+  }
+
+  .header-buttons {
+    gap: 6px;
+  }
+
+  .btn-ghost,
+  .btn-white {
+    padding: 7px 14px;
+    font-size: 0.82em;
+  }
+
+  /* ── HERO ── */
+  .hero {
+    flex-direction: column;
+    padding: 50px 20px;
+    text-align: center;
+    min-height: auto;
+  }
+
+  .hero-content {
+    max-width: 100%;
+  }
+
+  .hero-title {
+    font-size: 1.8em;
+    margin-bottom: 14px;
+  }
+
+  .hero-subtitle {
+    font-size: 0.95em;
+  }
+
+  .hero-buttons {
+    justify-content: center;
+    gap: 10px;
+  }
+
+  .btn-primary-lg,
+  .btn-outline-lg {
+    padding: 12px 24px;
+    font-size: 0.9em;
+  }
+
+  .hero-stats {
+    justify-content: center;
+    gap: 16px;
+    padding: 14px 16px;
+  }
+
+  .stat strong {
+    font-size: 1.2em;
+  }
+
+  .stat-divider {
+    height: 30px;
+  }
+
+  .hero-image {
+    width: 100%;
+  }
+
+  .hero-card {
+    min-width: auto;
+    width: 100%;
+    padding: 24px;
+  }
+
+  /* ── SERVICES ── */
+  .services {
+    padding: 50px 20px;
+  }
+
+  .services-grid {
+    grid-template-columns: 1fr 1fr; /* 2 columns on mobile */
+    gap: 14px;
+  }
+
+  .service-card {
+    padding: 20px 16px;
+  }
+
+  .service-icon {
+    width: 44px;
+    height: 44px;
+    font-size: 1.3em;
+  }
+
+  .service-card h3 {
+    font-size: 0.88em;
+  }
+
+  .service-card p {
+    font-size: 0.8em;
+  }
+
+  /* ── SECTION HEADERS ── */
+  .section-header h2 {
+    font-size: 1.6em;
+  }
+
+  /* ── ABOUT ── */
+  .about {
+    flex-direction: column;
+    padding: 50px 20px;
+    gap: 30px;
+  }
+
+  .about-text h2 {
+    font-size: 1.5em;
+  }
+
+  .about-img-placeholder {
+    padding: 40px 20px;
+  }
+
+  /* ── CONTACT ── */
+  .contact {
+    padding: 50px 20px;
+  }
+
+  .contact-cards {
+    grid-template-columns: 1fr 1fr;
+    gap: 14px;
+  }
+
+  .contact-card {
+    padding: 20px 14px;
+  }
+
+  /* ── FOOTER ── */
+  .footer-top {
+    padding: 28px 20px;
+  }
+
+  .footer-bottom {
+    padding: 16px 20px;
+  }
+
+  /* ── FORMS (register & login) ── */
+  .form-container {
+    margin: 20px 16px;
+    padding: 28px 22px;
+    border-radius: 14px;
+  }
+
+  .form-container h2 {
+    font-size: 1.4em;
+  }
+
+  /* ── DASHBOARD ── */
+  .sidebar {
+    width: 100%;
+    min-height: auto;
+    position: relative;
+    flex-direction: row;
+    align-items: center;
+    padding: 12px 16px;
+    flex-wrap: wrap;
+    gap: 6px;
+  }
+
+  .sidebar-brand {
+    margin-bottom: 0;
+    padding-bottom: 0;
+    border-bottom: none;
+    margin-right: auto;
+  }
+
+  .sidebar-menu {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 4px;
+    flex: none;
+  }
+
+  .sidebar-menu li a {
+    padding: 7px 10px;
+    font-size: 0.75em;
+    margin-bottom: 0;
+  }
+
+  .sidebar-menu li a .icon {
+    width: 22px;
+    height: 22px;
+    font-size: 0.8em;
+  }
+
+  .sidebar-menu li.logout {
+    display: none; /* hide logout in mobile nav bar, put it elsewhere */
+  }
+
+  .main {
+    margin-left: 0;
+    padding: 16px;
+  }
+
+  .topbar {
+    padding: 14px 16px;
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+
+  .topbar h2 {
+    font-size: 1em;
+  }
+
+  .row.g-3 {
+    gap: 12px;
+  }
+
+  .col-md-3 {
+    width: 48%; /* 2 stat cards per row on mobile */
+  }
+
+  .stat-card {
+    padding: 16px;
+    gap: 12px;
+  }
+
+  .stat-icon {
+    width: 40px;
+    height: 40px;
+    font-size: 1.1em;
+  }
+
+  .stat-info h3 {
+    font-size: 1.5em;
+  }
+
+  .table-card-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+    padding: 14px 16px;
+  }
+
+  .search-box {
+    width: 100%;
+  }
+
+  /* Make table scrollable horizontally on small screens */
+  .table-card {
+    overflow-x: auto;
+  }
+
+  table {
+    min-width: 600px;
+  }
+
+  thead th,
+  tbody td {
+    padding: 10px 12px;
+    font-size: 0.8em;
+  }
+}
+
+/* ══════════════════════════════════════════════
+   RESPONSIVE — SMALL PHONES (max 480px)
+══════════════════════════════════════════════ */
+@media (max-width: 480px) {
+
+  .hero-title {
+    font-size: 1.5em;
+  }
+
+  .hero-buttons {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .btn-primary-lg,
+  .btn-outline-lg {
+    width: 100%;
+    text-align: center;
+  }
+
+  .hero-stats {
+    flex-direction: column;
+    gap: 12px;
+    text-align: center;
+  }
+
+  .stat-divider {
+    width: 60px;
+    height: 1px;
+  }
+
+  .services-grid {
+    grid-template-columns: 1fr; /* 1 column on very small phones */
+  }
+
+  .contact-cards {
+    grid-template-columns: 1fr;
+  }
+
+  .col-md-3 {
+    width: 100%; /* 1 stat card per row on tiny screens */
+  }
+
+  .form-container {
+    margin: 14px 12px;
+    padding: 24px 16px;
+  }
+
+  .sidebar-menu li a span:not(.icon) {
+    display: none; /* show only icons on tiny screens */
+  }
 }
 
 /* ══════════════════════════════════════════════
@@ -542,7 +3174,383 @@ body {
   color: #64748b;
   font-size: 0.85em;
 }
+/* ══════════════════════════════════════════════
+   RESPONSIVE — TABLET (max 1024px)
+══════════════════════════════════════════════ */
+@media (max-width: 1024px) {
+  .header {
+    padding: 14px 30px;
+  }
 
+  .hero {
+    padding: 60px 30px;
+  }
+
+  .hero-title {
+    font-size: 2.2em;
+  }
+
+  .services {
+    padding: 60px 30px;
+  }
+
+  .about {
+    padding: 60px 30px;
+  }
+
+  .contact {
+    padding: 60px 30px;
+  }
+
+  .footer-top {
+    padding: 30px;
+  }
+
+  .footer-bottom {
+    padding: 18px 30px;
+  }
+
+  /* Dashboard */
+  .sidebar {
+    width: 200px;
+  }
+  .main {
+    margin-left: 200px;
+    padding: 20px;
+  }
+}
+
+/* ══════════════════════════════════════════════
+   RESPONSIVE — MOBILE (max 768px)
+══════════════════════════════════════════════ */
+@media (max-width: 768px) {
+
+  /* ── HEADER ── */
+  .header {
+    padding: 12px 20px;
+    gap: 10px;
+  }
+
+  .clinic-name {
+    font-size: 1em;
+  }
+
+  .clinic-tagline {
+    display: none; /* hide tagline on small screens */
+  }
+
+  .nav {
+    display: none; /* hide nav links on mobile */
+  }
+
+  .header-buttons {
+    gap: 6px;
+  }
+
+  .btn-ghost,
+  .btn-white {
+    padding: 7px 14px;
+    font-size: 0.82em;
+  }
+
+  /* ── HERO ── */
+  .hero {
+    flex-direction: column;
+    padding: 50px 20px;
+    text-align: center;
+    min-height: auto;
+  }
+
+  .hero-content {
+    max-width: 100%;
+  }
+
+  .hero-title {
+    font-size: 1.8em;
+    margin-bottom: 14px;
+  }
+
+  .hero-subtitle {
+    font-size: 0.95em;
+  }
+
+  .hero-buttons {
+    justify-content: center;
+    gap: 10px;
+  }
+
+  .btn-primary-lg,
+  .btn-outline-lg {
+    padding: 12px 24px;
+    font-size: 0.9em;
+  }
+
+  .hero-stats {
+    justify-content: center;
+    gap: 16px;
+    padding: 14px 16px;
+  }
+
+  .stat strong {
+    font-size: 1.2em;
+  }
+
+  .stat-divider {
+    height: 30px;
+  }
+
+  .hero-image {
+    width: 100%;
+  }
+
+  .hero-card {
+    min-width: auto;
+    width: 100%;
+    padding: 24px;
+  }
+
+  /* ── SERVICES ── */
+  .services {
+    padding: 50px 20px;
+  }
+
+  .services-grid {
+    grid-template-columns: 1fr 1fr; /* 2 columns on mobile */
+    gap: 14px;
+  }
+
+  .service-card {
+    padding: 20px 16px;
+  }
+
+  .service-icon {
+    width: 44px;
+    height: 44px;
+    font-size: 1.3em;
+  }
+
+  .service-card h3 {
+    font-size: 0.88em;
+  }
+
+  .service-card p {
+    font-size: 0.8em;
+  }
+
+  /* ── SECTION HEADERS ── */
+  .section-header h2 {
+    font-size: 1.6em;
+  }
+
+  /* ── ABOUT ── */
+  .about {
+    flex-direction: column;
+    padding: 50px 20px;
+    gap: 30px;
+  }
+
+  .about-text h2 {
+    font-size: 1.5em;
+  }
+
+  .about-img-placeholder {
+    padding: 40px 20px;
+  }
+
+  /* ── CONTACT ── */
+  .contact {
+    padding: 50px 20px;
+  }
+
+  .contact-cards {
+    grid-template-columns: 1fr 1fr;
+    gap: 14px;
+  }
+
+  .contact-card {
+    padding: 20px 14px;
+  }
+
+  /* ── FOOTER ── */
+  .footer-top {
+    padding: 28px 20px;
+  }
+
+  .footer-bottom {
+    padding: 16px 20px;
+  }
+
+  /* ── FORMS (register & login) ── */
+  .form-container {
+    margin: 20px 16px;
+    padding: 28px 22px;
+    border-radius: 14px;
+  }
+
+  .form-container h2 {
+    font-size: 1.4em;
+  }
+
+  /* ── DASHBOARD ── */
+  .sidebar {
+    width: 100%;
+    min-height: auto;
+    position: relative;
+    flex-direction: row;
+    align-items: center;
+    padding: 12px 16px;
+    flex-wrap: wrap;
+    gap: 6px;
+  }
+
+  .sidebar-brand {
+    margin-bottom: 0;
+    padding-bottom: 0;
+    border-bottom: none;
+    margin-right: auto;
+  }
+
+  .sidebar-menu {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 4px;
+    flex: none;
+  }
+
+  .sidebar-menu li a {
+    padding: 7px 10px;
+    font-size: 0.75em;
+    margin-bottom: 0;
+  }
+
+  .sidebar-menu li a .icon {
+    width: 22px;
+    height: 22px;
+    font-size: 0.8em;
+  }
+
+  .sidebar-menu li.logout {
+    display: none; /* hide logout in mobile nav bar, put it elsewhere */
+  }
+
+  .main {
+    margin-left: 0;
+    padding: 16px;
+  }
+
+  .topbar {
+    padding: 14px 16px;
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+
+  .topbar h2 {
+    font-size: 1em;
+  }
+
+  .row.g-3 {
+    gap: 12px;
+  }
+
+  .col-md-3 {
+    width: 48%; /* 2 stat cards per row on mobile */
+  }
+
+  .stat-card {
+    padding: 16px;
+    gap: 12px;
+  }
+
+  .stat-icon {
+    width: 40px;
+    height: 40px;
+    font-size: 1.1em;
+  }
+
+  .stat-info h3 {
+    font-size: 1.5em;
+  }
+
+  .table-card-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+    padding: 14px 16px;
+  }
+
+  .search-box {
+    width: 100%;
+  }
+
+  /* Make table scrollable horizontally on small screens */
+  .table-card {
+    overflow-x: auto;
+  }
+
+  table {
+    min-width: 600px;
+  }
+
+  thead th,
+  tbody td {
+    padding: 10px 12px;
+    font-size: 0.8em;
+  }
+}
+
+/* ══════════════════════════════════════════════
+   RESPONSIVE — SMALL PHONES (max 480px)
+══════════════════════════════════════════════ */
+@media (max-width: 480px) {
+
+  .hero-title {
+    font-size: 1.5em;
+  }
+
+  .hero-buttons {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .btn-primary-lg,
+  .btn-outline-lg {
+    width: 100%;
+    text-align: center;
+  }
+
+  .hero-stats {
+    flex-direction: column;
+    gap: 12px;
+    text-align: center;
+  }
+
+  .stat-divider {
+    width: 60px;
+    height: 1px;
+  }
+
+  .services-grid {
+    grid-template-columns: 1fr; /* 1 column on very small phones */
+  }
+
+  .contact-cards {
+    grid-template-columns: 1fr;
+  }
+
+  .col-md-3 {
+    width: 100%; /* 1 stat card per row on tiny screens */
+  }
+
+  .form-container {
+    margin: 14px 12px;
+    padding: 24px 16px;
+  }
+
+  .sidebar-menu li a span:not(.icon) {
+    display: none; /* show only icons on tiny screens */
+  }
+}
 /* ══════════════════════════════════════════════
    FORM PAGES (Register & Login)
 ══════════════════════════════════════════════ */
@@ -698,4 +3706,381 @@ body {
   background: #fef2f2;
   color: #991b1b;
   border: 1px solid #fecaca;
+}
+/* ══════════════════════════════════════════════
+   RESPONSIVE — TABLET (max 1024px)
+══════════════════════════════════════════════ */
+@media (max-width: 1024px) {
+  .header {
+    padding: 14px 30px;
+  }
+
+  .hero {
+    padding: 60px 30px;
+  }
+
+  .hero-title {
+    font-size: 2.2em;
+  }
+
+  .services {
+    padding: 60px 30px;
+  }
+
+  .about {
+    padding: 60px 30px;
+  }
+
+  .contact {
+    padding: 60px 30px;
+  }
+
+  .footer-top {
+    padding: 30px;
+  }
+
+  .footer-bottom {
+    padding: 18px 30px;
+  }
+
+  /* Dashboard */
+  .sidebar {
+    width: 200px;
+  }
+  .main {
+    margin-left: 200px;
+    padding: 20px;
+  }
+}
+
+/* ══════════════════════════════════════════════
+   RESPONSIVE — MOBILE (max 768px)
+══════════════════════════════════════════════ */
+@media (max-width: 768px) {
+
+  /* ── HEADER ── */
+  .header {
+    padding: 12px 20px;
+    gap: 10px;
+  }
+
+  .clinic-name {
+    font-size: 1em;
+  }
+
+  .clinic-tagline {
+    display: none; /* hide tagline on small screens */
+  }
+
+  .nav {
+    display: none; /* hide nav links on mobile */
+  }
+
+  .header-buttons {
+    gap: 6px;
+  }
+
+  .btn-ghost,
+  .btn-white {
+    padding: 7px 14px;
+    font-size: 0.82em;
+  }
+
+  /* ── HERO ── */
+  .hero {
+    flex-direction: column;
+    padding: 50px 20px;
+    text-align: center;
+    min-height: auto;
+  }
+
+  .hero-content {
+    max-width: 100%;
+  }
+
+  .hero-title {
+    font-size: 1.8em;
+    margin-bottom: 14px;
+  }
+
+  .hero-subtitle {
+    font-size: 0.95em;
+  }
+
+  .hero-buttons {
+    justify-content: center;
+    gap: 10px;
+  }
+
+  .btn-primary-lg,
+  .btn-outline-lg {
+    padding: 12px 24px;
+    font-size: 0.9em;
+  }
+
+  .hero-stats {
+    justify-content: center;
+    gap: 16px;
+    padding: 14px 16px;
+  }
+
+  .stat strong {
+    font-size: 1.2em;
+  }
+
+  .stat-divider {
+    height: 30px;
+  }
+
+  .hero-image {
+    width: 100%;
+  }
+
+  .hero-card {
+    min-width: auto;
+    width: 100%;
+    padding: 24px;
+  }
+
+  /* ── SERVICES ── */
+  .services {
+    padding: 50px 20px;
+  }
+
+  .services-grid {
+    grid-template-columns: 1fr 1fr; /* 2 columns on mobile */
+    gap: 14px;
+  }
+
+  .service-card {
+    padding: 20px 16px;
+  }
+
+  .service-icon {
+    width: 44px;
+    height: 44px;
+    font-size: 1.3em;
+  }
+
+  .service-card h3 {
+    font-size: 0.88em;
+  }
+
+  .service-card p {
+    font-size: 0.8em;
+  }
+
+  /* ── SECTION HEADERS ── */
+  .section-header h2 {
+    font-size: 1.6em;
+  }
+
+  /* ── ABOUT ── */
+  .about {
+    flex-direction: column;
+    padding: 50px 20px;
+    gap: 30px;
+  }
+
+  .about-text h2 {
+    font-size: 1.5em;
+  }
+
+  .about-img-placeholder {
+    padding: 40px 20px;
+  }
+
+  /* ── CONTACT ── */
+  .contact {
+    padding: 50px 20px;
+  }
+
+  .contact-cards {
+    grid-template-columns: 1fr 1fr;
+    gap: 14px;
+  }
+
+  .contact-card {
+    padding: 20px 14px;
+  }
+
+  /* ── FOOTER ── */
+  .footer-top {
+    padding: 28px 20px;
+  }
+
+  .footer-bottom {
+    padding: 16px 20px;
+  }
+
+  /* ── FORMS (register & login) ── */
+  .form-container {
+    margin: 20px 16px;
+    padding: 28px 22px;
+    border-radius: 14px;
+  }
+
+  .form-container h2 {
+    font-size: 1.4em;
+  }
+
+  /* ── DASHBOARD ── */
+  .sidebar {
+    width: 100%;
+    min-height: auto;
+    position: relative;
+    flex-direction: row;
+    align-items: center;
+    padding: 12px 16px;
+    flex-wrap: wrap;
+    gap: 6px;
+  }
+
+  .sidebar-brand {
+    margin-bottom: 0;
+    padding-bottom: 0;
+    border-bottom: none;
+    margin-right: auto;
+  }
+
+  .sidebar-menu {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 4px;
+    flex: none;
+  }
+
+  .sidebar-menu li a {
+    padding: 7px 10px;
+    font-size: 0.75em;
+    margin-bottom: 0;
+  }
+
+  .sidebar-menu li a .icon {
+    width: 22px;
+    height: 22px;
+    font-size: 0.8em;
+  }
+
+  .sidebar-menu li.logout {
+    display: none; /* hide logout in mobile nav bar, put it elsewhere */
+  }
+
+  .main {
+    margin-left: 0;
+    padding: 16px;
+  }
+
+  .topbar {
+    padding: 14px 16px;
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+
+  .topbar h2 {
+    font-size: 1em;
+  }
+
+  .row.g-3 {
+    gap: 12px;
+  }
+
+  .col-md-3 {
+    width: 48%; /* 2 stat cards per row on mobile */
+  }
+
+  .stat-card {
+    padding: 16px;
+    gap: 12px;
+  }
+
+  .stat-icon {
+    width: 40px;
+    height: 40px;
+    font-size: 1.1em;
+  }
+
+  .stat-info h3 {
+    font-size: 1.5em;
+  }
+
+  .table-card-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+    padding: 14px 16px;
+  }
+
+  .search-box {
+    width: 100%;
+  }
+
+  /* Make table scrollable horizontally on small screens */
+  .table-card {
+    overflow-x: auto;
+  }
+
+  table {
+    min-width: 600px;
+  }
+
+  thead th,
+  tbody td {
+    padding: 10px 12px;
+    font-size: 0.8em;
+  }
+}
+
+/* ══════════════════════════════════════════════
+   RESPONSIVE — SMALL PHONES (max 480px)
+══════════════════════════════════════════════ */
+@media (max-width: 480px) {
+
+  .hero-title {
+    font-size: 1.5em;
+  }
+
+  .hero-buttons {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .btn-primary-lg,
+  .btn-outline-lg {
+    width: 100%;
+    text-align: center;
+  }
+
+  .hero-stats {
+    flex-direction: column;
+    gap: 12px;
+    text-align: center;
+  }
+
+  .stat-divider {
+    width: 60px;
+    height: 1px;
+  }
+
+  .services-grid {
+    grid-template-columns: 1fr; /* 1 column on very small phones */
+  }
+
+  .contact-cards {
+    grid-template-columns: 1fr;
+  }
+
+  .col-md-3 {
+    width: 100%; /* 1 stat card per row on tiny screens */
+  }
+
+  .form-container {
+    margin: 14px 12px;
+    padding: 24px 16px;
+  }
+
+  .sidebar-menu li a span:not(.icon) {
+    display: none; /* show only icons on tiny screens */
+  }
 }
