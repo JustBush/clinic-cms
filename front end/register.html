@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Register | Sunrise Medical Clinic</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body class="form-page">
+
+  <header class="header">
+    <div class="logo-section">
+      <div class="logo-circle">🏥</div>
+      <div>
+        <h1 class="clinic-name">Sunrise Medical Clinic</h1>
+        <p class="clinic-tagline">Quality Care, Digital Experience</p>
+      </div>
+    </div>
+    <nav class="nav">
+      <a href="index.html" class="nav-link">← Back to Home</a>
+      <a href="login.html" class="nav-link">Login</a>
+    </nav>
+  </header>
+
+  <div class="form-container">
+
+    <div class="form-logo">
+      <div class="logo-circle">🏥</div>
+      <h2>Create Account</h2>
+      <p class="form-subtitle">Register as a patient to access all services</p>
+    </div>
+
+    <div id="messageBox" class="message-box"></div>
+
+    <form id="registerForm">
+
+      <div class="form-group">
+        <label for="fullname">Full Name</label>
+        <input type="text" id="fullname" placeholder="e.g. Jane Wanjiru Kamau">
+        <div class="error-msg" id="err-fullname">⚠ Full name is required.</div>
+      </div>
+
+      <div class="form-group">
+        <label for="gender">Gender</label>
+        <select id="gender">
+          <option value="">-- Select Gender --</option>
+          <option value="Male">Male</option>
+          <option value="Female">Female</option>
+          <option value="Other">Other</option>
+        </select>
+        <div class="error-msg" id="err-gender">⚠ Please select your gender.</div>
+      </div>
+
+      <div class="form-group">
+        <label for="dob">Date of Birth</label>
+        <input type="date" id="dob">
+        <div class="error-msg" id="err-dob">⚠ Date of birth is required.</div>
+      </div>
+
+      <div class="form-group">
+        <label for="phone">Phone Number</label>
+        <input type="tel" id="phone" placeholder="e.g. +254712345678">
+        <div class="error-msg" id="err-phone">⚠ Enter a valid phone number (10–15 digits).</div>
+      </div>
+
+      <div class="form-group">
+        <label for="email">Email Address</label>
+        <input type="email" id="email" placeholder="e.g. jane@email.com">
+        <div class="error-msg" id="err-email">⚠ Enter a valid email address.</div>
+      </div>
+
+      <div class="form-group">
+        <label for="password">Password</label>
+        <input type="password" id="password" placeholder="Minimum 6 characters">
+        <div class="error-msg" id="err-password">⚠ Password must be at least 6 characters.</div>
+      </div>
+
+      <button type="submit" class="btn-form">Create Account</button>
+
+      <p class="form-footer">
+        Already have an account? <a href="login.html">Login here</a>
+      </p>
+
+    </form>
+  </div>
+
+  <script src="js/validate.js"></script>
+</body>
+</html>
